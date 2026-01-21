@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href='index.css' />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>client</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div>
+      <h2 id="sub"></h2>
+      <input id='wordInput'/>
+      <input id='wordInput2' />
+      <button id="addBtn">追加</button>
+      <button id="chgBtn" style="display: none;">編集</button>
+
+      <ul id="wordList"></ul>
+    </div> 
+
+    <!-- 다이얼로그 -->
+    <div id="dialog" class="hidden">
+      <div class="dialog-content">
+        <p id="dialogMsg"></p>
+        <button id="okBtn">확인</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
